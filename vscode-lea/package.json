@@ -146,7 +146,7 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "vscode-languageclient": "^9.0.1"
+    "vscode-languageclient": "^12.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.17.0",
